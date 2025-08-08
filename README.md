@@ -18,5 +18,5 @@ Hello, I'm a freshman at UT Austin studying ECE! feel free to look around my ran
 
 Explore my website [jeslynchang.com](http://www.jeslynchang.com/)!
 - 🔭 I’m currently working on building a portfolio website!
-- 🌱 I’m also learning Design on Figma + Web Development + getting back into art at the moment!
+- I'm also exploring more hardware and robotics @ UT!
 - Feel free to connect with me on social platforms @se1yu
