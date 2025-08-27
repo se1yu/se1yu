@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hello, I'm a freshman at UT Austin studying ECE! feel free to look around my random repositories.
+Hello, I'm a freshman at UT Austin studying ECE! ( please ignore my random repositories)
 
 Explore my website [jeslynchang.com](http://www.jeslynchang.com/)!
 - 🔭 I’m currently working on building a portfolio website!
