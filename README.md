@@ -14,10 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hello, I'm a freshman at UT Austin studying ECE! ( please ignore my random repositories)
+Hello, I'm a Jeslyn Chang! I'm an Electrical and Computer engineering student passionate about embedded systems, robotics, machine learning, and creative design at UT Austin.
 
-Explore my website [jeslynchang.com](http://www.jeslynchang.com/)!
-- 🔭 I’m currently working on building a portfolio website!
-- I'm also exploring more hardware and robotics @ UT!
-- Feel free to connect with me on social platforms @se1yu
+- On the side, I’m currently exploring Machine Learning algorithms and AI forecasters
+- I'm also exploring computer architecture and autonomous robotics @ UT 
 
+Feel free to check out my website [jeslynchang.com](http://www.jeslynchang.com/)
