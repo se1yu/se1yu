@@ -20,3 +20,5 @@ Explore my website [jeslynchang.com](http://www.jeslynchang.com/)!
 - 🔭 I’m currently working on building a portfolio website!
 - I'm also exploring more hardware and robotics @ UT!
 - Feel free to connect with me on social platforms @se1yu
+
+![Visitor Count](https:​//profile-counter.glitch.me/{se1yu}/count.svg)
