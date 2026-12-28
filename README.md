@@ -1,5 +1,6 @@
 <img src="./banner.svg" width="100%" alt="Jeslyn Chang, electrical and computer engineering at UT Austin">
 
+[ Banner designed in Figma, background image taken in Austin on film! ]
 ## ⋆｡𖦹 ° Welcome!
 
 Hello, I'm Jeslyn Chang! I'm an electrical and computer engineering student at UT Austin. I like embedded systems, computer architecture, and machine learning! I enjoy film photography, bouldering, 2D graphic design, painting, and video editing in my free time.
