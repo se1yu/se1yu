@@ -2,11 +2,10 @@
 
 ## ⋆｡𖦹 ° Welcome! 🐚⋆❀˖°
 
-Hello, I'm Jeslyn Chang! I'm an electrical and computer engineering student at UT Austin. I like embedded systems, computer architecture, machine learning, and making things look nice.
+Hello, I'm Jeslyn Chang! I'm an electrical and computer engineering student at UT Austin. I like embedded systems, computer architecture, and machine learning! I enjoy bouldering, 2D graphic design, painting, and video editing in my free time.
 
 ### 🌊 Right now
 
-- Building an AI forecaster for Valorant esports matches
 - Learning computer architecture, FPGAs, and RISC-V
 
 ### 🐚 Things I've made
