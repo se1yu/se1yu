@@ -1,22 +1,27 @@
+<img src="./banner.svg" width="100%" alt="Jeslyn Chang, electrical and computer engineering at UT Austin. A pixel-art ocean where a scallop shell grows out of a computer chip.">
+
 ## ⋆｡𖦹 ° Welcome! 🐚⋆❀˖°
 
-<!--
-**se1yu/se1yu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I'm Jeslyn Chang! I'm an electrical and computer engineering student at UT Austin. I like embedded systems, computer architecture, machine learning, and making things look nice.
 
-Here are some ideas to get you started:
+### 🌊 Right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Hello, I'm a Jeslyn Chang! I'm an Electrical and Computer engineering student passionate about embedded systems, robotics, machine learning, and creative design at UT Austin.
+- Building an AI forecaster for Valorant esports matches
+- Learning computer architecture, FPGAs, and RISC-V
 
-- On the side, I’m currently exploring Machine Learning algorithms and AI forecasters
-- I'm also exploring computer architecture and autonomous robotics @ UT 
+### 🐚 Things I've made
 
-Feel free to check out my website [jeslynchang.com](http://www.jeslynchang.com/)
+| Project | What it is |
+| :-- | :-- |
+| [**vlr-forecast**](https://github.com/se1yu/vlr-forecast) | Predicts Valorant match results and compares them with prediction market prices |
+| [**Telemetry board**](https://github.com/se1yu/TestingPSOMrevB) | Sensor board for Longhorn Racing's solar car: schematic, PCB layout, STM32 firmware, and CAN |
+| [**Block Blast**](https://github.com/se1yu/BlockBlast) | A handheld game console |
+| **3-key macropad** | My own PCB and 3D-modeled case, built because gaming wore out my laptop keys |
+
+### 🪸 Past work
+
+- [**Spot demo mode**](https://github.com/ivanna-utexas/spot_interactive_mode): co-developed a dance routine and an interactive mode for Boston Dynamics' Spot, shown live at CoRL 2026
+
+### 🫧 Say hi
+
+More of my work is at [jeslynchang.com](http://www.jeslynchang.com/)
